@@ -16,25 +16,20 @@
 |-------------------|----------------------------------|-------------------------------------|
 | Equipe de         | Estudantes do IFPI Campus Angical| Desenvolver e implementar o software|
 |desenvolvimento    | da disciplina de APS             |                                     |
-|                   |                                  |                                     |
 | Equipe de gestão  | Estudantes do IFPI Campus Angical| Identificar problemas e apontar     |
-| de projeto        |                                  | caminhos para a solução             |
-|                   |                                  |                                     |
+| de projeto        | Info 2                           | caminhos para a solução             |
 | Clientes          | Alunos dos ônibus e motoristas   | Disponibilizar informações          |
 |                   |                                  | sobre os alunos                     |
 
 
 ### 3.2 Resumo do usuário
-|     Nome    |       Descrição                                        |
+|     Nome    |                    Descrição                           |
 |-------------|--------------------------------------------------------|
-| Aluno       | Utilizará o software para validação de entrada e saída |
-|-------------|--------------------------------------------------------|           
+| Aluno       | Utilizará o software para validação de entrada e saída |         
 | Responsáveis| Serão notificados sobre a presença dos alunos no ônibus|
-|-------------|--------------------------------------------------------|
 | Motorista   | Será notificado na falta de alunos                     |
-|             |                                                        |
 ### 3.3 Ambiente de usuário
-
+O software será usado em todos os navegadores.
 ### 3.4 Perfis dos usuários
 
 ### 3.4.1 Corpo docente
