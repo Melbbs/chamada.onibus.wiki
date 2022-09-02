@@ -9,5 +9,5 @@ Qrcode para marcar a presença dos alunos
 |Maria Eduarda  |Posição                         |caang.2020119iinf20@aluno.ifpi.edu.br|
 |Tamires Santos | Descrição da Parte Interessada |caang.2021119iinf32@aluno.ifpi.edu.br|
 |Melissa Lorena | Perfis dos Tipos de usuário    |caang.2021119iinf26@aluno.ifpi.Edu.br|
-|Elane Nunes    | Visão Geral do Produto         |caang.2021                           |
+|Elane Nunes    | Visão Geral do Produto         |caang.20191iia10@aluno.ifpi.edu.br   |
 |Brenda Giovanna| Recursos do Produto            |caang.2021119iinf03@aluno.ifpi.edu.br|
