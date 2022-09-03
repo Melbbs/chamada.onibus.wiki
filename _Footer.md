@@ -1,7 +1,10 @@
 # 1 Introdução
 ### 1.1 Propósito
+ Facilitar a organização e a ter um controle dos alunos que fazem uso do ônibus.
 ### 1.2 Escopo
+Criar um APP para os alunos e responsáveis dos mesmos. Onde os alunos terão acesso ao ônibus através do QR CODE e seus responsáveis receberão uma notificação.
 ### 1.3 Visão geral
+Evitar que pessoas fora os alunos façam uso do transporte escolar, causando a insuficiência de assentos para os alunos e colocando em risco sua segurança nas estradas.
 
 # 2 Posição
 ### 2.1 Oportunidade de Negócios
