@@ -33,10 +33,17 @@ Evitar que pessoas fora os alunos façam uso do transporte escolar, causando a i
 | Motorista   | Será notificado na falta de alunos                     |
 ### 3.3 Ambiente de usuário
 O software será usado em todos os navegadores.
-### 3.4 Perfis dos usuários
+# 3.4 Perfis dos usuários
 
-### 3.4.1 Corpo docente
-
+### 3.4.1 Alunos
+|  Representantes    |                     Usuário                     |
+|--------------------|-------------------------------------------------|
+|    Descrição       | O usuário precisa ter seu nome na chamada do ônibus, para ter um controle de quem pode ou não entrar, e não correr o risco de ser esquecido|  
+|       Tipo         | Aluno/Professor do IFPI|
+| Responsabilidades  | Ter o nome na chamada, e comparecer ao ônibus na hora certa|
+|Critérios de sucesso| Não esquecer alunos na escola e não permitir que alunos de outras cidades usem o transporte|
+| Envolvimento       | Alto
+| Comentário/Problemas| - |
 ### 3.4.2 Alunos
 
 ### 3.5 Principais necessidades da parte interessada ou do Usuário
