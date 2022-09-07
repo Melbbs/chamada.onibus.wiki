@@ -54,12 +54,13 @@ O software será usado em todos os navegadores.
 ### 4.2 Resumo das capacidades
 
 # 5 Recursos do Produto
-### 5.1 Manter Aluno, Responsável, Professor e Diretor
-
-### 5.2 Controlar Entrada/Saída dos alunos
-
+### 5.1 Manter Aluno, Responsável e Motorista
+O sistema vai manter o cadastro dos alunos, responsáveis e motorista.
+### 5.2 Controlar Entrada dos alunos 
+O motorista teria uma frequência para saber se todos os alunos estão no ônibus e seus respectivos pontos de entrada.
 ### 5.3 Notificar o responsável
-
-### 5.4 Armazenar notas
-
-### 5.5 Consultar aluno
+O responsável será notificado sobre localização do ônibus em tempo real e receberá uma notificação com antecedência se haverá ônibus no dia seguinte.
+### 5.4 Controle de pagamentos
+Os alunos serão notificado sobre o dia de pagamento. E o motorista será notificado quando ocorresse um pagamento e teria um um controle de quem já pagou e de quem esta em debito.
+### 5.5 Saída do ônibus
+Os alunos seriam notificados do horário de saída do ônibus de cada ponto. 
