@@ -42,12 +42,16 @@ O software será usado em todos os navegadores.
 |       Tipo         | Aluno/Professor do IFPI|
 | Responsabilidades  | Ter o nome na chamada, e comparecer ao ônibus na hora certa|
 |Critérios de sucesso| Não esquecer alunos na escola e não permitir que alunos de outras cidades usem o transporte|
-| Envolvimento       | Alto
+| Envolvimento       | Baixo
 | Comentário/Problemas| - |
-### 3.4.2 Alunos
 
 ### 3.5 Principais necessidades da parte interessada ou do Usuário
-
+|      Necessidades                 | Prioridades |             Interesses              | Solução atual | Solução Proposta |
+|-----------------------------------|-------------|-------------------------------------|---------------|------------------|
+|Controlar a transportação do aluno | Média       |Manter o Controle do alunos no ônibus|               |                  |
+|                                   |             |                                     |               |                  | 
+|                                   |             |                                     |               |                  |
+|                                   |             |                                     |               |                  |
 # 4 Visão Geral do Produto
 ### 4.1 Perspectiva do Produto
 
