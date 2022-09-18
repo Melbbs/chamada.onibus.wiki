@@ -54,6 +54,7 @@ O software será usado em todos os navegadores.
 |                                   |             |                                     |               |                  |
 # 4 Visão Geral do Produto
 ### 4.1 Perspectiva do Produto
+O sistema irá oferecer uma maneira informatizada e eficiente de controlar a entrada e saída do aluno usando um leitor de QRcode. O aluno vai fazer uma identificação de cadastramento, o nome do aluno, horário de entrada e SMS informando os pais se o aluno está no ônibus. 
 
 ### 4.2 Resumo das capacidades
 
