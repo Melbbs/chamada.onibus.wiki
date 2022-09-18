@@ -10,17 +10,18 @@ Evitar que pessoas fora os alunos façam uso do transporte escolar, causando a i
 ### 2.1 Oportunidade de Negócios
 Não existe uma forma de monitorar as entradas e saídas dos alunos que fazem uso do ônibus. Nosso projeto busca solucionar esse problema, por meio da criação de um app, que será disponibilizado aos alunos e seus responsáveis. Com o app, o aluno poderá marcar presença, informar quando não irá utilizar o transporte, o app também mandará notificações aos responsáveis sobre essas e outras informações. 
 ### 2.2 Instrução do problema
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-|
+| O problema seria        | a dificuldade para monitorar e organizar os usuários do ônibus                                                         |
+| que afeta               | alunos e responsáveis                                                                                                  |
+| cujo impacto é          | a falta de controle e organização no transporte                                                                        |
+| e uma boa solução seria | a criação de um app que seria usado pelos alunos para marcarem presença; avisarem quando não irão usar o ônibus e etc  |
 
 ### 2.3 Instrução de posição do produto
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| para  | alunos e seus responsáveis |
+| que |precisam de uma ferramenta para o controle e organização do ônibus|
+| o(a)  | estudante  |
+| que | faz uso do ônibus para chegar até a escola, para poder ajudar na organização e controle do mesmo  |
+| diferente do | forma que é usado hoje em dia |
+| nosso produto | é uma alternativa para solucionar o problema existe |
 
 # 3 Descrição da Parte Interessada e do Usuário
 ### 3.1 Resumo da parte interessada
