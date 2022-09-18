@@ -25,8 +25,8 @@ Não existe uma forma de monitorar as entradas e saídas dos alunos que fazem us
 | Que  | Precisam de uma ferramenta para o controle e organização do ônibus |
 | O(A)  | Estudante|
 | Que   | Faz uso do ônibus para chegar até a escola, para poder ajudar na organização e controle do mesmo  |
-| Diferente do | Forma que é usado hoje em dia  |
-| Nosso produto | É uma alternativa para solucionar o problema existe |
+| Diferente do | modo que é feito esse controle hoje em dia  |
+| Nosso produto | É uma alternativa simples para solucionar o problema existente |
 
 
 # 3 Descrição da Parte Interessada e do Usuário
