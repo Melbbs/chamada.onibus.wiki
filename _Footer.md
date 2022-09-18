@@ -66,10 +66,13 @@ O software será usado em todos os navegadores.
 O sistema irá oferecer uma maneira informatizada e eficiente de controlar a entrada e saída do aluno usando um leitor de QRcode. O aluno vai fazer uma identificação de cadastramento, o nome do aluno, horário de entrada e SMS informando os pais se o aluno está no ônibus. 
 
 ### 4.2 Resumo das capacidades
-| First Header  | Second Header |
+| Benefício para o aluno e responsáveis:                                           | Recursos de suporte: |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Possuir um controle de chegada e saída do ônibus; | A entrada e saída será verificada pelo QRCODE após a apresentação do mesmo;  |
+| Manter os responsáveis sempre informados sobre os horários de saída e chegada do ônibus;  | Envio de SMS para o(s) responsável(is) após o aluno usar o QRCODE durante a entrada e saída do ônibus;  |
+| Obter informações referentes as faltas dos alunos no ônibus.  | Um monitoramento do ônibus sobre seu processo.  |
+
+
 
 
 # 5 Recursos do Produto
