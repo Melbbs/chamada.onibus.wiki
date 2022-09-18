@@ -9,16 +9,8 @@
 ### **2.1 Oportunidade de Negócios**
 
 ### **2.2 Instrução do problema**
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
 
 ### **2.3 Instrução de posição do produto**
-| First Heade   | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
 
 # 3 Descrição da Parte Interessada e do Usuário
 ### **3.1 Resumo da parte interessada**
@@ -39,10 +31,6 @@
 ### **4.1 Perspectiva do Produto**
 
 ### **4.2 Resumo das capacidades**
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
 
 
 # Recursos do Produto
