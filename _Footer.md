@@ -8,7 +8,7 @@ Evitar que pessoas fora os alunos façam uso do transporte escolar, causando a i
 
 # 2 Posição
 ### 2.1 Oportunidade de Negócios
-
+Não existe uma forma de monitorar as entradas e saídas dos alunos que fazem uso do ônibus. Nosso projeto busca solucionar esse problema, por meio da criação de um app, que será disponibilizado aos alunos e seus responsáveis. Com o app, o aluno poderá marcar presença, informar quando não irá utilizar o transporte, o app também mandará notificações aos responsáveis sobre essas e outras informações. 
 ### 2.2 Instrução do problema
 
 ### 2.3 Instrução de posição do produto
