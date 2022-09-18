@@ -70,7 +70,7 @@ O sistema irá oferecer uma maneira informatizada e eficiente de controlar a ent
 | ------------- | ------------- |
 | Possuir um controle de chegada e saída do ônibus; | A entrada e saída será verificada pelo QRCODE após a apresentação do mesmo;  |
 | Manter os responsáveis sempre informados sobre os horários de saída e chegada do ônibus;  | Envio de SMS para o(s) responsável(is) após o aluno usar o QRCODE durante a entrada e saída do ônibus;  |
-| Obter informações referentes as faltas dos alunos no ônibus.  | Um monitoramento do ônibus sobre seu processo.  |
+| Obter informações referentes as faltas dos alunos no ônibus;  | Um monitoramento do ônibus sobre seu processo;  |
 
 
 
