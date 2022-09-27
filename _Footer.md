@@ -64,7 +64,7 @@ O software será usado em todos os navegadores.
 ### 3.5 Principais necessidades da parte interessada ou do Usuário
 |      Necessidades                 | Prioridades |             Interesses              | Solução atual | Solução Proposta |
 |-----------------------------------|-------------|-------------------------------------|---------------|------------------|
-|Controlar a transportação do aluno | Média       |Manter o Controle do alunos no ônibus|               |                  |
+|Controlar a transportação do aluno | Média       |Manter o Controle dos alunos no ônibus. Não permitir a entrada de estudantes estranhos ao ônibus|Fazer utilização de um aplicativo que prove que o aluno pertence ao ônibus|Ter um controle maior de quem está ou não no ônibus. Assim que feita a chamada o sitema indica quem está presente. Para o sistema mostrar a falta do aluno na segunda chamada(saída), é necessário que o este seja identificado na primeira chamada(chegada).                   |
 |                                   |             |                                     |               |                  | 
 |                                   |             |                                     |               |                  |
 |                                   |             |                                     |               |                  |
