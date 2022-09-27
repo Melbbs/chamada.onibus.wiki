@@ -13,7 +13,17 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | Motorista | Recebe o pagamento e coloca no sistema quando não haverá ônibus |
 | Sistema | Registra entradas e saídas do ônibus; notifica o responsável por sms; notifica quando não haverá ônibus |
 
-## 2.2 Descrições de Casos de Uso 
+## 2.2 Descrições de Casos de Uso
+| Caso de uso  | Descrição |
+| ------------- | ------------- |
+| UC01 - Sistema  | Visualiza se o aluno entrou. |
+| UC02 - Aluno   | Avisa que vai faltar.  |
+| UC03 - Sistema  | Registra entrada e saída do aluno.  |
+| UC04 - Sistema | Notifica o responsável com SMS. |  
+| UC05 - Motorista  | Notifica quando não haverá ônibus.  |
+| UC06 - Sistema   | Notifica quando receber o pagamento.  |
+
+ 
 
 # 3 Visão Lógica
 
