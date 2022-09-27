@@ -6,6 +6,12 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 # 2. Visão dos Casos de Uso
 ![Diagrama Projeto drawio](https://user-images.githubusercontent.com/112480201/192605068-dae1250d-e71c-4b52-af4d-049fbf55e821.png)
 ## 2.1 Atores de Casos de Uso
+| Ator  | Descrição |
+| ------------- | ------------- |
+| Aluno  | Irá registrar entrada e saída; poderá consultar seus dados; avisa que vai faltar |
+| Responsável | Recebe notificações, caso o aluno entre ou saia do ônibus  |
+| Motorista | Recebe o pagamento e coloca no sistema quando não haverá ônibus |
+| Sistema | Registra entradas e saídas do ônibus; notifica o responsável por sms; notifica quando não haverá ônibus |
 
 ## 2.2 Descrições de Casos de Uso 
 
