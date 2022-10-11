@@ -28,5 +28,5 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 # 3 Visão Lógica
 
 ## 3.1 Classe
-![image](https://user-images.githubusercontent.com/112514774/195020626-50bf8cc0-d85c-4827-a031-4079fcc04a09.png)
+![image](https://user-images.githubusercontent.com/112514774/195021148-679c928b-384b-4977-993c-d4cab9452b74.png)
 
