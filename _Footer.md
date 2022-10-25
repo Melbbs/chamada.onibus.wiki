@@ -61,6 +61,11 @@ O software será usado em todos os navegadores.
 | Envolvimento       | Baixo
 | Comentário/Problemas| - |
 
+### 3.4.2 Responsável
+| Representantes |                            Usuário                     |
+|----------------|--------------------------------------------------------|
+|   Descrição    |
+
 ### 3.5 Principais necessidades da parte interessada ou do Usuário
 |      Necessidades                 | Prioridades |             Interesses              | Solução atual | Solução Proposta |
 |-----------------------------------|-------------|-------------------------------------|---------------|------------------|
