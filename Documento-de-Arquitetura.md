@@ -28,5 +28,4 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 # 3 Visão Lógica
 
 ## 3.1 Classe
-![Diagrama sem nome drawio (1)](https://user-images.githubusercontent.com/112514774/195021749-bf963a94-b0e5-4a1b-95b4-4fc5e73f6542.png)
-
+![Diagrama sem nome drawio (1)](https://user-images.githubusercontent.com/112480998/198167161-48f12c6d-1b87-4c50-a6f7-f6c46f0a1bbd.png)
