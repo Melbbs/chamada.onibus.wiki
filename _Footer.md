@@ -73,7 +73,7 @@ O software será usado em todos os navegadores.
 |----------------|--------------------------------------------------------|
 |   Descrição    | O usuário terá a responsabilidade de levar os alunos para casa. Através do aplicativo o usuário saberá quando todos os alunos já estiverem no transporte, os alunos que faltaram, e a hora que já poderá sair|
 |     Tipo       | Motorista do Ônibus
-|Responsabilidades| Registrar o percuso dos alunos, e transmitir informações sobre o ônibus e alunos|
+|Responsabilidades| Receber informações dos alunos em relação ao ônibus, Registrar o percuso dos alunos, e transmitir informações sobre o ônibus e alunos|
 |Critérios de sucesso| O usuário teré o contole dos alunos que estão ou não no ônibus|
 |    Envolvimento    | Alto|
 |Comentários/Problemas| - |
