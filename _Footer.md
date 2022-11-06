@@ -33,12 +33,9 @@ Não existe uma forma de monitorar as entradas e saídas dos alunos que fazem us
 ### 3.1 Resumo da parte interessada
 |      Nome         |          Descrição               |            Responsabilidade         |
 |-------------------|----------------------------------|-------------------------------------|
-| Equipe de         | Estudantes do IFPI Campus Angical| Desenvolver e implementar o software|
-|desenvolvimento    | da disciplina de APS             |                                     |
-| Equipe de gestão  | Estudantes do IFPI Campus Angical| Identificar problemas e apontar     |
-| de projeto        | Info 2                           | caminhos para a solução             |
-| Clientes          | Alunos dos ônibus e motoristas   | Disponibilizar informações          |
-|                   |                                  | sobre os alunos                     |
+| Equipe de desenvolvimento| Estudantes do IFPI Campus Angical da disciplina de APS | Desenvolver e implementar o software|
+| Equipe de gestão  de projeto| Estudantes do IFPI Campus Angical Info 2| Identificar problemas e apontar caminhos para a solução|
+| Clientes          | Alunos dos ônibus e motoristas   | Disponibilizar informações sobre os alunos|
 
 
 ### 3.2 Resumo do usuário
@@ -58,14 +55,28 @@ O software será usado em todos os navegadores.
 |       Tipo         | Aluno/Professor do IFPI|
 | Responsabilidades  | Ter o nome na chamada, e comparecer ao ônibus na hora certa|
 |Critérios de sucesso| Não esquecer alunos na escola e não permitir que alunos de outras cidades usem o transporte|
-| Envolvimento       | Baixo
+| Envolvimento       | Alto|
 | Comentário/Problemas| - |
 
 ### 3.4.2 Responsável
 | Representantes |                            Usuário                     |
 |----------------|--------------------------------------------------------|
-|   Descrição    |
+|   Descrição    | O usuario será notificado, caso ocorra algum problema com o aluno|
+|     Tipo       | Pais de Alunos e Responáveis|
+|Responsabilidades|Receber informações relacionadas ao aluno, no ônibus|
+|Critérios de sucesso| O responsável terá um controle sobre o perurso do aluno|
+|   Envolvimento | Médio|
+|Comentários/Problemas| - |
 
+### 3.4.3 Motorista
+| Representantes |                            Usuário                     |
+|----------------|--------------------------------------------------------|
+|   Descrição    | O usuário terá a responsabilidade de levar os alunos para casa. Através do aplicativo o usuário saberá quando todos os alunos já estiverem no transporte, os alunos que faltaram, e a hora que já poderá sair|
+|     Tipo       | Motorista do Ônibus
+|Responsabilidades| Registrar o percuso dos alunos, e transmitir informações sobre o ônibus e alunos|
+|Critérios de sucesso| O usuário teré o contole dos alunos que estão ou não no ônibus|
+|    Envolvimento    | Alto|
+|Comentários/Problemas| - |
 ### 3.5 Principais necessidades da parte interessada ou do Usuário
 |      Necessidades                 | Prioridades |             Interesses              | Solução atual | Solução Proposta |
 |-----------------------------------|-------------|-------------------------------------|---------------|------------------|
